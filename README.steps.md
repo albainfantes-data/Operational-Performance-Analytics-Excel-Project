@@ -124,7 +124,7 @@ Operational imbalance: A pivot table combining *Warehouse* and *Department* was 
 Workforce inefficiencies: Workforce performance was evaluated by aggregating key inefficiency indicators at the *Employee\_ID* level using a pivot table. The results show noticeable variation across employees, indicating differences in productivity, processing time, and operational performance. In particular, consistently high delay values were observed across all employees, suggesting that processing delays may represent a significant,  
 system-wide inefficiency requiring priority attention. In contrast, other indicators such as error flags and rework occurrences remain relatively low, though still important to consider in order to identify underlying causes and potential areas for targeted improvement.
 
-![Operational Analysis](screenshots\operational_analysis_sheet.png)
+![Operational Analysis](screenshots/operational_analysis_sheet.png)
 *Screenshot of correct Operational\_Analysis sheet.*
 
 2. **Quality & Error Management** (Final results in “Quality\_&\_Error\_Management” sheet)
@@ -152,7 +152,7 @@ escalation rates in morning and afternoon shifts may warrant further review to a
 
 High-volume but low-quality segments: Operational segments were evaluated by comparing transaction volume with key quality indicators, including escalation flags, rework requirements, delay minutes, error flags, and average customer satisfaction scores across departments, employees, and warehouses. Results show that, across segments, flag indicators total approximately 2,000 instances, with an average customer satisfaction score of 3 and a mean processing delay of 268.8 minutes. While the presence of operational flags may be expected in high-activity segments, their consistent occurrence alongside moderate satisfaction levels suggests underlying inefficiencies. Addressing these issues could help reduce delays, minimize rework, and improve overall customer experience.
 
-![Quality & Error Management](screenshots\quality_&_error_management_sheet.png)
+![Quality & Error Management](screenshots/quality_&_error_management_sheet.png)
 *Screenshot of Quality\_&\_Error\_Management sheet.*
 
 3. **Cost & Revenue Efficiency** (Final results in “Cost\_&\_Revenue\_Efficiency” sheet)
@@ -182,7 +182,7 @@ revenue-generating segments may also indicate potential inefficiencies that coul
 Financial impact of operational failures: The financial impact of operational failures was estimated by identifying transactions affected by error flags, rework requirements, processing delays, or escalation events, and summing the associated revenue impact for those cases. This analysis produced a total impact of $22,330,854.66, indicating that a substantial portion of revenue is linked to transactions experiencing operational issues.  
 While this figure does not necessarily represent direct losses, it highlights a significant level of revenue potentially exposed to inefficiencies or service disruptions. Given the magnitude of the affected revenue, further review is recommended to identify underlying causes and opportunities to improve operational reliability.
 
-![Cost & Revenue Efficiency](screenshots\cost_&_revenue_efficiency_sheet.png)
+![Cost & Revenue Efficiency](screenshots/cost_&_revenue_efficiency_sheet.png)
 *Screenshot of Cost\_&\_Revenue\_Efficiency sheet.*
 
 4. **Delay & Risk Analysis** (Final results in “Delay\_&\_Risk\_Analysis” sheet)
@@ -209,7 +209,7 @@ Overall, while escalation activity appears to be partially influenced by both op
 Structural issues vs isolated problems: The analysis of operational risk clusters across departments, warehouses, and employees indicates that most performance metrics, such as escalation flags, delays, and rework, are relatively consistent across segments. This suggests that operational challenges are largely structural, reflecting system-wide inefficiencies rather than issues confined to specific areas.  
 However, some isolated deviations were identified. Notably, the Fulfillment department exhibits higher-than-average escalation levels despite lower processing volumes, alongside elevated operational risk indicators. This pattern may point to localized inefficiencies or service disruptions within that department, distinguishing it from the broader structural trend. While these isolated cases are limited, they highlight the importance of targeted review in specific segments. Overall, the findings suggest that both system-wide process improvements and selective, segment-level interventions may be necessary to enhance operational performance.
 
-![Delay & Risk Analysis](screenshots\delay_&_risk_analysis_sheet.png)
+![Delay & Risk Analysis](screenshots/delay_&_risk_analysis_sheet.png)
 *Screenshot of Delay\_&\_Risk\_Analysis sheet.*
 
 5. **Executive Dashboard Requirements** (Final results in “Dashboard” sheet and file)
@@ -253,7 +253,7 @@ Top/bottom performers (warehouse, department, shift) (pie charts) Slicers:
 
   - Shift.
 
-![Dashboard](screenshots\dashboard_sheet_file.png)
+![Dashboard](screenshots/dashboard_sheet_file.png)
 *Screenshot of Dashboard sheet and file.*
 
 6. **Advanced analysis** (Final results in “Advanced\_Analysis” sheet)
@@ -273,7 +273,7 @@ This dispersion indicates that error frequency alone is not a strong predictor o
 From an operational perspective, these findings imply that customer satisfaction is influenced by a broader set of factors beyond recorded error events. Elements such as issue resolution effectiveness, response time, service interaction quality, and overall customer experience likely play a more significant role in shaping satisfaction outcomes.  
 Further analysis is therefore recommended to incorporate additional variables and develop a more comprehensive understanding of the key drivers impacting customer satisfaction.
 
-![Advanced Analysis](screenshots\advanced_analysis_sheet.png)
+![Advanced Analysis](screenshots/advanced_analysis_sheet.png)
 *Screenshot of Advanced\_Analysis sheet.*
 
 **Overall Conclusion**
